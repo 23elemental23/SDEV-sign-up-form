@@ -1,0 +1,17 @@
+body{
+    background-color: #808080;
+}
+#age, #firstname, #day, #night, #jobexp{
+    color:#3f3f3f;
+    background-color: #c0c0c0;
+    font-style: italic;
+}
+
+label{
+    color:#dddddd;
+}
+
+.explanation{
+    font-weight: bold;
+    color: #101010;
+}
